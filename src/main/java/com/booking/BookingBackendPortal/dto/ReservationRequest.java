@@ -1,10 +1,16 @@
 package com.booking.BookingBackendPortal.dto;
 
 import jakarta.validation.constraints.NotNull;
+import lombok.Getter;
+import lombok.Setter;
+
 import java.math.BigDecimal;
 import java.time.Instant;
 
+@Setter
+@Getter
 public class ReservationRequest {
+    // Getters and setters
     @NotNull
     private Long resourceId;
 
@@ -19,13 +25,4 @@ public class ReservationRequest {
 
     public ReservationRequest() {}
 
-    // Getters and setters
-    public Long getResourceId() { return resourceId; }
-    public void setResourceId(Long resourceId) { this.resourceId = resourceId; }
-    public BigDecimal getPrice() { return price; }
-    public void setPrice(BigDecimal price) { this.price = price; }
-    public Instant getStartTime() { return startTime; }
-    public void setStartTime(Instant startTime) { this.startTime = startTime; }
-    public Instant getEndTime() { return endTime; }
-    public void setEndTime(Instant endTime) { this.endTime = endTime; }
 }
